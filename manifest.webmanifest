@@ -1,0 +1,13 @@
+
+{
+  "name": "KiranaSmart - Expiry Reminders",
+  "short_name": "KiranaSmart",
+  "description": "Simple shop inventory and product expiry reminders.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f3ee",
+  "theme_color": "#15803d",
+  "lang": "en"
+}
